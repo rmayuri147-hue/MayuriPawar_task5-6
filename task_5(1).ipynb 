@@ -1,0 +1,15 @@
+#Name :- Mayuri Dnyaneshwar Pawar
+#branch :- Computer
+#Task 1 of matplotlib (Task 5)
+
+import matplotlib.pyplot as plt
+import numpy as np
+
+x = np.linspace(0, 10, 100)
+y = 3 * x + 2
+
+plt.plot(x, y)
+plt.xlabel("X Axis")
+plt.ylabel("Y Axis")
+plt.title("Line Chart: y = 3x + 2")
+plt.show()
